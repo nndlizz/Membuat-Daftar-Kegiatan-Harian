@@ -1,0 +1,79 @@
+body {
+    background: linear-gradient(to right, rgb(117, 161, 226), lightblue);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: auto;
+}
+
+h2{
+    text-align: center;
+    color: darkblue;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+form{
+    background-color: white;
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 0 2px 2px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+#itemInput {
+    flex: 1;
+    width: 100%;
+    padding: 10px;
+    border-color: lightgray;
+    border-radius: 5px;
+    font-size: 15px;
+    transition: border-color 0.2s ease;
+}
+
+#itemInput:focus{
+    border-color: rgb(107, 177, 238);
+}
+
+#btn{
+    padding: 5px; 
+    font-size:24px; 
+    background-color:rgb(107, 177, 238);
+    color: white;
+    border-radius: 5px;
+}
+
+#btn:hover{
+    background-color: lightblue;
+}
+
+#errorMessage{
+    color: red;
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+#daftar{
+    list-style: none;
+    padding: 0;
+    margin: 8px 10px;
+}
+
+#daftar li{
+    margin-bottom: 8px;
+    color: #333;
+    background: rgba(188, 187, 187, 0.4);
+    padding: 8px 10 px;
+    border-radius: 8px;
+}
+
+.invalid {
+  border-color: red !important;
+}
+
+.valid {
+  border-color: green !important; 
+}
